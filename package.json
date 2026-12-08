@@ -1,0 +1,55 @@
+{
+  "name": "korean-registry-watch",
+  "version": "1.0.0",
+  "description": "부동산 고유번호나 법인 번호를 등록해 두면 등기 변동을 자동으로 확인하고 알려 주는 Node.js 라이브러리 | Register a property or company and get notified when its registry record changes.",
+  "keywords": [
+    "korean",
+    "korea",
+    "registry-monitoring",
+    "property-watch",
+    "change-detection",
+    "real-estate",
+    "corporation",
+    "등기변동",
+    "등기모니터링",
+    "부동산등기감시",
+    "법인등기변동",
+    "등기변경알림",
+    "부동산권리변동",
+    "apick"
+  ],
+  "license": "MIT",
+  "author": "APICK (https://apick.app)",
+  "homepage": "https://apick.app/dev_guide/registry_watch?utm_source=npm&utm_medium=lib&utm_campaign=korean-registry-watch",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/korean-registry-watch.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/korean-registry-watch/issues"
+  },
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "sideEffects": false
+}
