@@ -1,6 +1,6 @@
 {
   "name": "korean-registry-watch",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "부동산 고유번호나 법인 번호를 등록해 두면 등기 변동을 자동으로 확인하고 알려 주는 Node.js 라이브러리 | Register a property or company and get notified when its registry record changes.",
   "keywords": [
     "korean",
